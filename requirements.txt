@@ -1,0 +1,13 @@
+# Human Detection Security System - Python Dependencies
+
+# Computer Vision
+opencv-python>=4.5.0
+
+# Numerical Operations
+numpy>=1.19.0
+
+# HTTP Requests (for Telegram API)
+requests>=2.25.0
+
+# Optional: For better performance
+# opencv-contrib-python>=4.5.0  # Uncomment for additional OpenCV features
